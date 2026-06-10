@@ -1,4 +1,5 @@
 # 🐯 Vagh Bakari Game — Django Project
+![Game Screenshot](image.png)
 
 ## File Structure
 ```
